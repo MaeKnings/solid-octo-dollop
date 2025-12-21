@@ -12,3 +12,10 @@
 
 pkg/
 src/
+
+# Secrets
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
