@@ -1,3 +1,4 @@
+# Archives
 *.tar
 *.tar.*
 *.jar
@@ -6,9 +7,28 @@
 *.deb
 *.zip
 *.tgz
+
+# Logs
 *.log
 *.log.*
 *.sig
+npm-debug.log*
+yarn-error.log
 
+# Build output
 pkg/
 src/
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
