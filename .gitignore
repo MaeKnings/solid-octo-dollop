@@ -10,5 +10,6 @@
 *.log.*
 *.sig
 
+# Untracked source code cannot be audited for security vulnerabilities.
+# By default, the `src` directory should be tracked by version control.
 pkg/
-src/
