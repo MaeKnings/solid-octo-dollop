@@ -11,4 +11,6 @@
 *.sig
 
 pkg/
-src/
+
+# The src/ directory should not be ignored. Untracked source code is a security risk
+# as it cannot be audited or version controlled.

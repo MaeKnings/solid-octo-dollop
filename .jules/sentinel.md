@@ -1,0 +1,4 @@
+## 2023-10-27 - Misconfigured .gitignore Hiding Source Code
+**Vulnerability:** The repository's `.gitignore` file was configured to ignore the `src/` directory. This meant that all application source code was untracked by version control, making it impossible to audit, review, or revert changes.
+**Learning:** A misconfigured `.gitignore` is not just a developer convenience issue; it's a foundational security risk. Untracked code can hide vulnerabilities, hardcoded secrets, or malicious logic from the entire security review process. The absence of code in the repository was not because the project was empty, but because it was hidden.
+**Prevention:** Always review the `.gitignore` file in new repositories to ensure critical source directories like `src/` are not being ignored. Version control is the first line of defense in code security.
