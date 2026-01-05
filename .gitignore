@@ -10,5 +10,6 @@
 *.log.*
 *.sig
 
+# The src/ directory should always be tracked in version control.
+# Ignoring it prevents security audits, version history, and proper dependency management.
 pkg/
-src/
