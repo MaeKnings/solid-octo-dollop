@@ -11,4 +11,4 @@
 *.sig
 
 pkg/
-src/
+# The src/ directory must be tracked to allow for security audits.
