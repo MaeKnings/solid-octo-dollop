@@ -11,4 +11,6 @@
 *.sig
 
 pkg/
-src/
+
+# The src/ directory contains application source code and must be tracked
+# in version control to allow for security audits and vulnerability scanning.
