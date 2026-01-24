@@ -12,3 +12,11 @@
 
 pkg/
 src/
+
+# Environment variables
+.env
+.env.*
+
+# Secrets and private keys
+*.pem
+id_rsa
