@@ -12,3 +12,8 @@
 
 pkg/
 src/
+
+# Secrets and credentials
+.env
+*.pem
+*.key
