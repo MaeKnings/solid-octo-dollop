@@ -12,3 +12,38 @@
 
 pkg/
 src/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+*.pem
+*.key
+*.cer
+*.p12
+*.pfx
+*private.key
+*secret*
+*token*
+*password*
+
+# Cloud provider credentials
+.aws/
+.gcp/
+.azure/
+credentials*
+config
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Mac and Windows thumbnails
+._*
+Thumbs.db
