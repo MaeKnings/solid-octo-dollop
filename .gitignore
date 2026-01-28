@@ -12,3 +12,21 @@
 
 pkg/
 src/
+
+# Sensitive files
+.env*
+*.pem
+*.key
+*.cer
+*.p12
+*.pfx
+*~
+*.swp
+
+# IDE directories
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
