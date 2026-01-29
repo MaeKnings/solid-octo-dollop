@@ -12,3 +12,13 @@
 
 pkg/
 src/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Cloud provider credentials
+.aws/
+.gcp/
+.azure/
