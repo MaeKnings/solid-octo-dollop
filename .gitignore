@@ -12,3 +12,7 @@
 
 pkg/
 src/
+
+# Security: Prevent leaking dependencies and environment secrets
+node_modules/
+.env
