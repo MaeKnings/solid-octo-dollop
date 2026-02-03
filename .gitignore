@@ -10,5 +10,8 @@
 *.log.*
 *.sig
 
-pkg/
-src/
+# SECURITY: Ensure source code in src/ and pkg/ is tracked and audited
+# and prevent sensitive environment variables and dependencies from being committed.
+.env
+.env.local
+node_modules/
