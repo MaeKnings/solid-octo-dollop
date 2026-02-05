@@ -10,5 +10,6 @@
 *.log.*
 *.sig
 
-pkg/
-src/
+# Security: Prevent committing secrets and environment files
+.env*
+node_modules/
